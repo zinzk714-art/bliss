@@ -1,0 +1,7 @@
+# Local image assets and bundled copies (third-party image rights).
+/assets/*
+!/assets/README.md
+/dist/
+__pycache__/
+.DS_Store
+Thumbs.db
